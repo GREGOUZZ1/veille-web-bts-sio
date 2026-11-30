@@ -1,8 +1,60 @@
 {
-  "last_updated": "2026-11-23T18:59:54+00:00",
-  "article_count": 68,
-  "errors": [],
+  "last_updated": "2026-11-30T19:58:47+00:00",
+  "article_count": 73,
+  "errors": [
+    "Traduction indisponible : HTTP Error 429: Too Many Requests. Articles originaux conservés ; nouvel essai à la prochaine collecte."
+  ],
   "articles": [
+    {
+      "id": "3488bdae6b595f89",
+      "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+      "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+      "source": "CSS-Tricks",
+      "date": "2026-11-30",
+      "category": "HTML & CSS",
+      "summary": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements. CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks . You should…",
+      "language": "en"
+    },
+    {
+      "id": "418af8d5c425eb9c",
+      "title": "Using light-dark() without getting caught out",
+      "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+      "source": "CSS-Tricks",
+      "date": "2026-11-27",
+      "category": "HTML & CSS",
+      "summary": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well. Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks . You…",
+      "language": "en"
+    },
+    {
+      "id": "b5aaf9cb218e57e7",
+      "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
+      "url": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
+      "source": "CSS-Tricks",
+      "date": "2026-11-25",
+      "category": "HTML & CSS",
+      "summary": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out. We’re going full 2013-meets-2026 with an art-directed piece that … RSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks . You…",
+      "language": "en"
+    },
+    {
+      "id": "45f170fc650bae81",
+      "title": "Style Queries as Conditional Modifiers",
+      "url": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
+      "source": "CSS-Tricks",
+      "date": "2026-11-25",
+      "category": "HTML & CSS",
+      "summary": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up. Style Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks . You…",
+      "language": "en"
+    },
+    {
+      "id": "7ddb05bca20e8a88",
+      "title": "Bundler-free npm imports in the browser",
+      "url": "https://javascriptweekly.com/issues/812",
+      "source": "JavaScript Weekly",
+      "date": "2026-11-24",
+      "category": "Sécurité web",
+      "summary": "#​812 — November 24, 2026 Read on the Web JavaScript Weekly Nudeps: Bundler-Like Imports, None of the Baggage — What if you could npm install a package and import it by name in the browser without a bundler? Lea and Dmitry Sharabin's new tool makes this easier than ever using import maps (which it keeps up to date). Run npx nudeps install and add…",
+      "language": "en"
+    },
     {
       "id": "993c3515171da1d8",
       "title": "Utiliser des solutions de secours pour un frontal robuste",
