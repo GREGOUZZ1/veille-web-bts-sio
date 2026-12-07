@@ -1,10 +1,80 @@
 {
-  "last_updated": "2026-11-30T19:58:47+00:00",
-  "article_count": 73,
+  "last_updated": "2026-12-07T20:31:44+00:00",
+  "article_count": 80,
   "errors": [
     "Traduction indisponible : HTTP Error 429: Too Many Requests. Articles originaux conservés ; nouvel essai à la prochaine collecte."
   ],
   "articles": [
+    {
+      "id": "9ff759bc708d7ce7",
+      "title": "Let’s Create random() CSS Shapes",
+      "url": "https://css-tricks.com/random-css-shapes/",
+      "source": "CSS-Tricks",
+      "date": "2026-12-07",
+      "category": "HTML & CSS",
+      "summary": "In case you missed it, we got a new random() ! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+      "language": "en"
+    },
+    {
+      "id": "9981aecce0ef87e3",
+      "title": "Strings in text-overflow: A Win for Truncated Text!",
+      "url": "https://css-tricks.com/css-text-overflow-strings/",
+      "source": "CSS-Tricks",
+      "date": "2026-12-04",
+      "category": "HTML & CSS",
+      "summary": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+      "language": "en"
+    },
+    {
+      "id": "47edfee7f27cfb3e",
+      "title": "translate3d()",
+      "url": "https://css-tricks.com/almanac/functions/t/translate3d/",
+      "source": "CSS-Tricks",
+      "date": "2026-12-03",
+      "category": "HTML & CSS",
+      "summary": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+      "language": "en"
+    },
+    {
+      "id": "d85caa34baa53d37",
+      "title": "Expanded Font Fallbacks",
+      "url": "https://css-tricks.com/expanded-font-fallbacks/",
+      "source": "CSS-Tricks",
+      "date": "2026-12-02",
+      "category": "HTML & CSS",
+      "summary": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right? @font-face { font-family: \"NewFont\"; src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\") tech(variations); font-display: swap; font-weight: 200 700; } It’s declared on … Expanded Font Fallbacks originally…",
+      "language": "en"
+    },
+    {
+      "id": "8ad9cc678d9ea857",
+      "title": "alpha()",
+      "url": "https://css-tricks.com/almanac/functions/a/alpha/",
+      "source": "CSS-Tricks",
+      "date": "2026-12-01",
+      "category": "HTML & CSS",
+      "summary": "The CSS alpha() function takes a relative color and adds transparency to it. alpha() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+      "language": "en"
+    },
+    {
+      "id": "55d793bb25ab85cd",
+      "title": "A month with JavaScript off by default",
+      "url": "https://javascriptweekly.com/issues/813",
+      "source": "JavaScript Weekly",
+      "date": "2026-12-01",
+      "category": "Sécurité web",
+      "summary": "#​813 — December 1, 2026 Read on the Web JavaScript Weekly Which JavaScript Table Library Should You Use? — Needing a table for his dataset service, Rufus spun up nine examples to weigh up his options (one as a plain <table> and eight using libraries like AG Grid and TanStack Table ). You can see/play with them all here, as well as see the code…",
+      "language": "en"
+    },
+    {
+      "id": "436500582097e7c9",
+      "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+      "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+      "source": "Smashing Magazine",
+      "date": "2026-12-01",
+      "category": "Développement web",
+      "summary": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+      "language": "en"
+    },
     {
       "id": "3488bdae6b595f89",
       "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
